@@ -1,1 +1,2 @@
 3–5 sentences) explaining why version control is important in collaborative projects.
+e advantages of Git compared to manual file management.
